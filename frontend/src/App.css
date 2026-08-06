@@ -1,0 +1,14 @@
+a {
+  color: #667eea;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #5568d3;
+  text-decoration: underline;
+}
+
+table a {
+  word-break: break-all;
+}
